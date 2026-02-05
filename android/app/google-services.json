@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1045154677922",
+    "project_id": "planex-4cc13",
+    "storage_bucket": "planex-4cc13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045154677922:android:73302b4df4b1f7321bc3fb",
+        "android_client_info": {
+          "package_name": "com.lnpinfo.planexapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1045154677922-0ea835bqe9h7hvdtbn41n8bb03hbgej5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lnpinfo.planexapp",
+            "certificate_hash": "c86a9cf8e02be456c92e602c365c1d978d20f2a8"
+          }
+        },
+        {
+          "client_id": "1045154677922-1nrpjnq9coctlser6chuvhjh20q58onr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpw7ujasbpUqcWoaJgDSFJJth5YWC-Swk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1045154677922-1nrpjnq9coctlser6chuvhjh20q58onr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1045154677922-bi3tvvas3jdms0rt27sa4f39adfmgk6m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.lnpinfo.planexapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
